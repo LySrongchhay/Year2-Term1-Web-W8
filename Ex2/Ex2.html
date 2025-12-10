@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basis Theory - Payment Optimization</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px) translateX(0px);
+            }
+
+            50% {
+                transform: translateY(-20px) translateX(10px);
+            }
+        }
+
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .float-animation-delayed {
+            animation: float 6s ease-in-out infinite;
+            animation-delay: 1s;
+        }
+
+        .float-animation-delayed-2 {
+            animation: float 6s ease-in-out infinite;
+            animation-delay: 2s;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50">
+    <!-- Top Banner -->
+    <div class="bg-lime-300 text-center py-3 px-4">
+        <p class="text-sm md:text-base text-gray-800">
+            Outgrew the ugly sweater...and your PSP? Upgrade your payments, not just your wardrobe.
+            <span class="inline-block ml-2">→</span>
+        </p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center space-x-8">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 rounded"><img src="logo.png" alt=""></div>
+                        <div class="flex flex-col leading-tight">
+                            <span class="text-lg font-bold">Basis</span>
+                            <span class="text-lg font-bold">Theory</span>
+                        </div>
+                    </div>
+
+                    <!-- Nav Links -->
+                    <div class="hidden md:flex items-center space-x-6">
+                        <a href="#" class="text-gray-600 hover:text-gray-900 flex items-center">
+                            Use Cases <span class="ml-1">∨</span>
+                        </a>
+                        <a href="#" class="text-gray-600 hover:text-gray-900 flex items-center">
+                            Solutions <span class="ml-1">∨</span>
+                        </a>
+                        <a href="#" class="text-gray-600 hover:text-gray-900">Why Basis Theory</a>
+                        <a href="#" class="text-gray-600 hover:text-gray-900">Pricing</a>
+                        <a href="#" class="text-gray-600 hover:text-gray-900 flex items-center">
+                            Blog <span class="ml-1">↗</span>
+                        </a>
+                        <a href="#" class="text-gray-600 hover:text-gray-900 flex items-center">
+                            Docs <span class="ml-1">↗</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side Buttons -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-700 hover:text-gray-900 font-medium">Login</button>
+                    <button class="bg-black text-white px-6 py-2 rounded-full hover:bg-gray-800 transition">
+                        Get a demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-32">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+            <!-- Left Content -->
+            <div class="space-y-8">
+                <h1 class="text-6xl lg:text-7xl font-bold leading-tight">
+                    Built to keep customers transacting
+                </h1>
+
+                <p class="text-xl text-gray-600 leading-relaxed">
+                    More than a token vault—Basis Theory routes, tokenizes, and optimizes your payments to drive
+                    conversion, resilience, and retention.
+                </p>
+
+                <!-- Features List -->
+                <div class="flex flex-wrap gap-6 pt-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-6 h-6 bg-black rounded flex items-center justify-center text-white text-xs">↗
+                        </div>
+                        <span class="text-gray-800 font-medium">Boost authorization rates</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-6 h-6 bg-black rounded flex items-center justify-center text-white text-xs">↗
+                        </div>
+                        <span class="text-gray-800 font-medium">Reduce churn</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <div class="w-6 h-6 bg-black rounded flex items-center justify-center text-white text-xs">↗
+                        </div>
+                        <span class="text-gray-800 font-medium">Route to any PSP</span>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <button
+                        class="bg-cyan-300 text-gray-900 px-8 py-3 rounded-full font-medium hover:bg-cyan-400 transition flex items-center">
+                        Request a demo <span class="ml-2">→</span>
+                    </button>
+                    <button class="text-gray-900 px-8 py-3 rounded-full font-medium hover:bg-gray-100 transition">
+                        Start implementing
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Content - Isometric Card Illustration -->
+            <div class="relative h-96 lg:h-[600px]">
+                <!-- Connection Lines -->
+                <svg class="absolute inset-0 w-full h-full" style="z-index: 0;">
+                    <line x1="80%" y1="15%" x2="50%" y2="50%" stroke="#d1d5db" stroke-width="2"
+                        stroke-dasharray="5,5" />
+                    <line x1="85%" y1="25%" x2="50%" y2="50%" stroke="#d1d5db" stroke-width="2"
+                        stroke-dasharray="5,5" />
+                    <line x1="90%" y1="35%" x2="50%" y2="50%" stroke="#10b981" stroke-width="2" />
+                </svg>
+
+                <!-- Payment Provider Badges -->
+                <div class="absolute top-[10%] right-[5%] float-animation">
+                    <div class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        sardine
+                    </div>
+                </div>
+                <div class="absolute top-[15%] right-[15%] float-animation-delayed">
+                    <div
+                        class="bg-white text-gray-800 px-4 py-2 rounded-full text-sm font-semibold shadow-lg border border-gray-200">
+                        riskified
+                    </div>
+                </div>
+                <div class="absolute top-[20%] right-[2%] float-animation-delayed-2">
+                    <div class="bg-blue-700 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        F⚡RTER
+                    </div>
+                </div>
+                <div class="absolute top-[30%] right-[8%] float-animation">
+                    <div class="bg-purple-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        Recurly
+                    </div>
+                </div>
+                <div class="absolute top-[35%] right-[20%] float-animation-delayed">
+                    <div class="bg-orange-500 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        chargebee
+                    </div>
+                </div>
+                <div class="absolute top-[40%] right-[5%] float-animation-delayed-2">
+                    <div class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        recharge
+                    </div>
+                </div>
+                <div class="absolute top-[50%] right-[10%] float-animation">
+                    <div class="bg-cyan-400 text-gray-900 px-4 py-2 rounded-full text-sm font-semibold shadow-lg">
+                        pagos
+                    </div>
+                </div>
+                <div class="absolute top-[55%] right-[25%] float-animation-delayed">
+                    <div
+                        class="bg-white text-gray-800 px-4 py-2 rounded-full text-sm font-semibold shadow-lg border border-gray-200">
+                        flex
+                    </div>
+                </div>
+
+                <!-- Main Card (Isometric) -->
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
+                    style="perspective: 1000px;">
+                    <div class="relative"
+                        style="transform: rotateX(15deg) rotateY(-15deg) rotateZ(5deg); transform-style: preserve-3d;">
+                        <!-- Card Base -->
+                        <div class="w-80 h-52 bg-white rounded-2xl shadow-2xl overflow-hidden border border-gray-200">
+                            <!-- Card Content -->
+                            <div class="p-6">
+                                <!-- Card Number -->
+                                <div class="mb-8 text-gray-300 text-xs tracking-wider">
+                                    •••• •••• •••• ••••
+                                </div>
+
+                                <!-- Card Logo -->
+                                <div class="flex justify-center mb-4">
+                                    <div class="relative w-20 h-20">
+                                        <!-- Basis Theory Logo -->
+                                        <div
+                                            class="absolute inset-0 bg-gray-900 rounded-xl flex items-center justify-center">
+                                            <div class="flex space-x-1">
+                                                <div class="w-6 h-10 bg-cyan-400 rounded-sm"></div>
+                                                <div class="w-6 h-10 bg-cyan-400 rounded-sm transform translate-y-2">
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card Shadow/Depth -->
+                        <div class="absolute inset-0 bg-gradient-to-br from-transparent to-gray-400 rounded-2xl opacity-20"
+                            style="transform: translateZ(-20px);"></div>
+                    </div>
+                </div>
+
+                <!-- Additional elements -->
+                <div
+                    class="absolute bottom-[10%] right-[30%] w-32 h-32 bg-gray-100 rounded-lg opacity-30 transform rotate-12">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Chat Button -->
+    <button
+        class="fixed bottom-8 right-8 bg-cyan-400 text-gray-900 w-14 h-14 rounded-full shadow-lg hover:bg-cyan-500 transition flex items-center justify-center">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z">
+            </path>
+        </svg>
+    </button>
+</body>
+
+</html>
